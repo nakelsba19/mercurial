@@ -1,0 +1,22 @@
+/*
+ * Self-hosted variable fonts. Drop the two files below into assets/fonts/
+ * (see README "Fonts" section for download + subsetting instructions).
+ * Self-hosting + font-display: swap avoids a third-party request and an
+ * invisible-text wait on slow mobile connections.
+ */
+
+@font-face {
+	font-family: "Fraunces";
+	src: url("../fonts/fraunces-variable.woff2") format("woff2-variations"), url("../fonts/fraunces-variable.woff2") format("woff2");
+	font-weight: 300 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Inter";
+	src: url("../fonts/inter-variable.woff2") format("woff2-variations"), url("../fonts/inter-variable.woff2") format("woff2");
+	font-weight: 400 700;
+	font-style: normal;
+	font-display: swap;
+}

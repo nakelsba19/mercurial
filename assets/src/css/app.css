@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+	.aspect-golden {
+		aspect-ratio: 1.618 / 1;
+	}
+}
